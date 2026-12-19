@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <base href="/edunile-app/app/">
+  <meta charset="UTF-8">
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="منهاج — منصة تعليمية: كورسات، مدرّسين، وشهادة في مكان واحد.">
+  <meta name="theme-color" content="#F7F2E8">
+  <title>منهاج</title>
+  <link rel="icon" type="image/png" href="favicon.png"/>
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+  <link rel="manifest" href="manifest.json">
+  <style>
+    :root{--paper:#F7F2E8;--surface:#FFFDF8;--rule:#DCD3C2;--ink:#14171C;--action:#D2451E}
+    html,body{margin:0;height:100%;background:var(--paper);color:var(--ink);
+      font-family:"Segoe UI",Tahoma,"Noto Naskh Arabic","Noto Sans Arabic",Arial,sans-serif;
+      -webkit-font-smoothing:antialiased}
+    #mh-splash{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;
+      padding:24px;box-sizing:border-box;transition:opacity .25s ease}
+    #mh-splash.out{opacity:0}
+    .mh-card{width:100%;max-width:320px;background:var(--surface);border:1px solid var(--rule);
+      border-radius:18px;padding:28px 24px;text-align:center}
+    .mh-mark{font-size:34px;font-weight:700;letter-spacing:-.5px;line-height:1.2}
+    .mh-mark span{display:block;width:34px;height:3px;background:var(--action);
+      border-radius:2px;margin:10px auto 0}
+    .mh-sub{margin-top:12px;font-size:14px;color:#5A5F68}
+    .mh-bar{margin-top:22px;height:4px;background:var(--rule);border-radius:2px;overflow:hidden}
+    .mh-bar i{display:block;height:100%;width:35%;background:var(--action);border-radius:2px;
+      animation:mh 1.4s ease-in-out infinite}
+    @keyframes mh{0%{transform:translateX(120%)}100%{transform:translateX(-260%)}}
+    .mh-note{margin-top:14px;font-size:13px;color:#5A5F68}
+    .mh-slow{margin-top:10px;font-size:13px;color:#8A5B00}
+    .mh-slow a{color:var(--action);font-weight:600;text-decoration:none}
+  </style>
+</head>
+<body>
+  <div id="mh-splash">
+    <div class="mh-card">
+      <div class="mh-mark">منهاج<span></span></div>
+      <div class="mh-sub">منصة تعليمية</div>
+      <div class="mh-bar"><i></i></div>
+      <div class="mh-note">بنجهّز المنصة…</div>
+      <div class="mh-slow" id="mh-slow" hidden>التحميل بياخد وقت. <a href="./">جرّب تاني</a></div>
+    </div>
+  </div>
+  <script>
+    // Flutter paints its first frame over the splash; drop the splash when it does.
+    window.addEventListener('flutter-first-frame', function () {
+      document.documentElement.setAttribute('data-mh-ready', '1');
+      var s = document.getElementById('mh-splash');
+      if (s) { s.className = 'out'; setTimeout(function () { if (s.parentNode) s.parentNode.removeChild(s); }, 260); }
+    });
+    setTimeout(function () {
+      var slow = document.getElementById('mh-slow');
+      if (slow && !document.documentElement.hasAttribute('data-mh-ready')) slow.hidden = false;
+    }, 12000);
+  </script>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>

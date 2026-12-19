@@ -1,58 +1,122 @@
 <!DOCTYPE html>
-<html>
+<html lang="ar" dir="rtl">
 <head>
-  <!--
-    If you are serving your web app in a path other than the root, change the
-    href value below to reflect the base path you are serving from.
-
-    The path provided below has to start and end with a slash "/" in order for
-    it to work correctly.
-
-    For more details:
-    * https://developer.mozilla.org/en-US/docs/Web/HTML/Element/base
-
-    This is a placeholder for base href that will be replaced by the value of
-    the `--base-href` argument provided to `flutter build`.
-  -->
-  <base href="/edunile-app/">
-
-  <meta charset="UTF-8">
-  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
-  <meta name="description" content="A new Flutter project.">
-
-  <!--
-    Uncomment the tag below to lay the app out underneath the parts of the
-    screen that the device obstructs, such as a display cutout, the rounded
-    corners of the screen, or a home indicator.
-
-    Without it, the browser keeps the app clear of them, and `SafeArea` and
-    `MediaQuery.paddingOf` report no padding. With it, the app covers the whole
-    screen, and it is up to the app to keep its own content out of the way,
-    which is what `SafeArea` is for.
-  -->
-  <!-- <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"> -->
-
-  <!-- iOS meta tags & icons -->
-  <meta name="mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-status-bar-style" content="black">
-  <meta name="apple-mobile-web-app-title" content="edunile_student">
-  <link rel="apple-touch-icon" href="icons/Icon-192.png">
-
-  <!-- Favicon -->
-  <link rel="icon" type="image/png" href="favicon.png"/>
-
-  <title>edunile_student</title>
-  <link rel="manifest" href="manifest.json">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="description" content="منهاج — منصة تعليمية: كورسات، مدرّسين، وشهادة في مكان واحد.">
+<meta name="theme-color" content="#F7F2E8">
+<title>منهاج</title>
+<link rel="icon" type="image/png" href="app/favicon.png">
+<style>
+  :root{--paper:#F7F2E8;--surface:#FFFDF8;--rule:#DCD3C2;--ink:#14171C;--action:#D2451E}
+  html,body{margin:0;height:100%;background:var(--paper);color:var(--ink);
+    font-family:"Segoe UI",Tahoma,"Noto Naskh Arabic","Noto Sans Arabic",Arial,sans-serif;
+    -webkit-font-smoothing:antialiased}
+  #mh-shell{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;
+    padding:24px;box-sizing:border-box}
+  .mh-card{width:100%;max-width:320px;background:var(--surface);border:1px solid var(--rule);
+    border-radius:18px;padding:28px 24px;text-align:center}
+  .mh-mark{font-size:34px;font-weight:700;letter-spacing:-.5px;line-height:1.2}
+  .mh-mark span{display:block;width:34px;height:3px;background:var(--action);
+    border-radius:2px;margin:10px auto 0}
+  .mh-sub{margin-top:12px;font-size:14px;color:#5A5F68}
+  .mh-bar{margin-top:22px;height:4px;background:var(--rule);border-radius:2px;overflow:hidden}
+  .mh-bar i{display:block;height:100%;width:0%;background:var(--action);border-radius:2px;
+    transition:width .3s ease}
+  .mh-note{margin-top:14px;font-size:13px;color:#5A5F68}
+  .mh-enter{display:none;margin-top:16px;padding:11px 18px;border-radius:12px;background:var(--action);
+    color:#fff;font-size:14px;font-weight:600;text-decoration:none}
+  .mh-enter.on{display:inline-block}
+  .mh-slow{margin-top:10px;font-size:13px;color:#8A5B00;display:none}
+  .mh-slow.on{display:block}
+</style>
 </head>
 <body>
-  <!--
-    You can customize the "flutter_bootstrap.js" script.
-    This is useful to provide a custom configuration to the Flutter loader
-    or to give the user feedback during the initialization process.
+<div id="mh-shell">
+  <div class="mh-card">
+    <div class="mh-mark">منهاج<span></span></div>
+    <div class="mh-sub">منصة تعليمية</div>
+    <div class="mh-bar"><i id="mh-fill"></i></div>
+    <div class="mh-note" id="mh-note">بنجهّز المنصة…</div>
+    <a class="mh-enter" id="mh-enter" href="app/">افتح المنصة</a>
+    <div class="mh-slow" id="mh-slow">التحميل بياخد وقت على الشبكة دي. جرّب تاني بعد شوية.</div>
+  </div>
+</div>
+<script>
+(function () {
+  var APP = 'app/';
 
-    For more details:
-    * https://docs.flutter.dev/platform-integration/web/initialization
-  -->
-  <script src="flutter_bootstrap.js" async></script>
+  // A confirmation or OAuth callback must never wait behind this page.
+  var h = location.hash || '';
+  if (/access_token|refresh_token|error_description|error_code|type=signup|type=recovery/.test(h)) {
+    location.replace(APP + h);
+    return;
+  }
+
+  var fill = document.getElementById('mh-fill');
+  var note = document.getElementById('mh-note');
+  var enter = document.getElementById('mh-enter');
+  var slow = document.getElementById('mh-slow');
+  var fonts = 'assets/packages/edunile_shared/assets/fonts/';
+  var files = [
+    APP + 'index.html',
+    APP + 'flutter_bootstrap.js',
+    APP + 'main.dart.js',
+    APP + fonts + 'IBMPlexSansArabic-Regular.ttf',
+    APP + fonts + 'IBMPlexSansArabic-SemiBold.ttf',
+    APP + fonts + 'IBMPlexSansArabic-Bold.ttf',
+    APP + 'assets/fonts/MaterialIcons-Regular.otf',
+    // The engine downloads CanvasKit from this CDN itself; warming it here
+    // means the app does not start that download after the handover.
+    'https://www.gstatic.com/flutter-canvaskit/95122026668d749d712dbdb069255e7385e5029f/canvaskit.wasm'
+  ];
+
+  var total = 0, loaded = 0, known = 0, done = 0, left = files.length;
+  var handedOver = false;
+
+  function paint() {
+    var pct = total > 0 ? Math.min(99, Math.round(loaded / total * 100)) : Math.min(90, Math.round(done / files.length * 90));
+    fill.style.width = pct + '%';
+    note.textContent = 'بنجهّز المنصة… ' + pct + '%';
+  }
+
+  function handover() {
+    if (handedOver) return;
+    handedOver = true;
+    fill.style.width = '100%';
+    note.textContent = 'بنفتح المنصة…';
+    setTimeout(function () { location.replace(APP + (location.search || '') + (location.hash || '')); }, 120);
+  }
+
+  function finish() {
+    left--;
+    done++;
+    paint();
+    if (left <= 0) handover();
+  }
+
+  files.forEach(function (url) {
+    fetch(url, { credentials: 'same-origin' }).then(function (res) {
+      var len = parseInt(res.headers.get('content-length') || '0', 10);
+      if (len > 0) { total += len; known++; }
+      if (!res.body || !res.body.getReader) { return res.arrayBuffer(); }
+      var reader = res.body.getReader();
+      function step() {
+        return reader.read().then(function (r) {
+          if (r.done) return;
+          loaded += r.value.length;
+          paint();
+          return step();
+        });
+      }
+      return step();
+    }).then(finish, finish);
+  });
+
+  setTimeout(function () { enter.className = 'mh-enter on'; }, 4000);
+  setTimeout(function () { if (!handedOver) { slow.className = 'mh-slow on'; enter.className = 'mh-enter on'; } }, 22000);
+  setTimeout(function () { if (!handedOver) handover(); }, 30000);
+})();
+</script>
 </body>
 </html>
