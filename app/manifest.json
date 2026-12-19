@@ -3,9 +3,9 @@
     "short_name": "edunile_student",
     "start_url": ".",
     "display": "standalone",
-    "background_color": "#0175C2",
-    "theme_color": "#0175C2",
-    "description": "A new Flutter project.",
+    "background_color": "#F7F2E8",
+    "theme_color": "#F7F2E8",
+    "description": "منصة تعليمية: كورسات، مدرّسين، وشهادة في مكان واحد.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [

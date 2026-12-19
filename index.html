@@ -6,7 +6,10 @@
 <meta name="description" content="منهاج — منصة تعليمية: كورسات، مدرّسين، وشهادة في مكان واحد.">
 <meta name="theme-color" content="#F7F2E8">
 <title>منهاج</title>
-<link rel="icon" type="image/png" href="app/favicon.png">
+<link rel="icon" type="image/png" sizes="16x16" href="app/icons/Icon-192.png">
+<link rel="icon" type="image/png" sizes="48x48" href="app/favicon.png">
+<link rel="apple-touch-icon" href="app/icons/apple-touch-icon.png">
+<link rel="manifest" href="app/manifest.json">
 <style>
   :root{--paper:#F7F2E8;--surface:#FFFDF8;--rule:#DCD3C2;--ink:#14171C;--action:#D2451E}
   html,body{margin:0;height:100%;background:var(--paper);color:var(--ink);
@@ -20,9 +23,13 @@
   .mh-mark span{display:block;width:34px;height:3px;background:var(--action);
     border-radius:2px;margin:10px auto 0}
   .mh-sub{margin-top:12px;font-size:14px;color:#5A5F68}
-  .mh-bar{margin-top:22px;height:4px;background:var(--rule);border-radius:2px;overflow:hidden}
-  .mh-bar i{display:block;height:100%;width:0%;background:var(--action);border-radius:2px;
-    transition:width .3s ease}
+  .mh-bars{margin-top:22px;display:flex;flex-direction:column;gap:4px;align-items:flex-start}
+  .mh-bars i{display:block;height:4px;border-radius:2px;transform-origin:right center;
+    animation:mh-draw 1.4s ease-in-out infinite}
+  .mh-bars i:nth-child(1){width:34px;background:var(--action)}
+  .mh-bars i:nth-child(2){width:25px;background:var(--action);animation-delay:.13s}
+  .mh-bars i:nth-child(3){width:16px;background:var(--ink);animation-delay:.26s}
+  @keyframes mh-draw{0%{transform:scaleX(.18);opacity:.45}34%{transform:scaleX(1);opacity:1}100%{transform:scaleX(1);opacity:1}}
   .mh-note{margin-top:14px;font-size:13px;color:#5A5F68}
   .mh-enter{display:none;margin-top:16px;padding:11px 18px;border-radius:12px;background:var(--action);
     color:#fff;font-size:14px;font-weight:600;text-decoration:none}
@@ -36,7 +43,7 @@
   <div class="mh-card">
     <div class="mh-mark">منهاج<span></span></div>
     <div class="mh-sub">منصة تعليمية</div>
-    <div class="mh-bar"><i id="mh-fill"></i></div>
+    <div class="mh-bars"><i></i><i></i><i></i></div>
     <div class="mh-note" id="mh-note">بنجهّز المنصة…</div>
     <a class="mh-enter" id="mh-enter" href="app/">افتح المنصة</a>
     <div class="mh-slow" id="mh-slow">التحميل بياخد وقت على الشبكة دي. جرّب تاني بعد شوية.</div>
@@ -53,7 +60,6 @@
     return;
   }
 
-  var fill = document.getElementById('mh-fill');
   var note = document.getElementById('mh-note');
   var enter = document.getElementById('mh-enter');
   var slow = document.getElementById('mh-slow');
@@ -76,14 +82,12 @@
 
   function paint() {
     var pct = total > 0 ? Math.min(99, Math.round(loaded / total * 100)) : Math.min(90, Math.round(done / files.length * 90));
-    fill.style.width = pct + '%';
     note.textContent = 'بنجهّز المنصة… ' + pct + '%';
   }
 
   function handover() {
     if (handedOver) return;
     handedOver = true;
-    fill.style.width = '100%';
     note.textContent = 'بنفتح المنصة…';
     setTimeout(function () { location.replace(APP + (location.search || '') + (location.hash || '')); }, 120);
   }
