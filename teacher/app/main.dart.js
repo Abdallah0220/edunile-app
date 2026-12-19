@@ -50306,7 +50306,7 @@ return A.eX(s,A.aQ(this.c,s,s,s,B.cR.xc(this.gZ2(),12),s,s),B.B,s,new A.cW(r,s,s
 A.RM.prototype={
 L(a){var s=null,r=A.uu(s,B.NG,"IBMPlexSansArabic",B.dQ,!0),q=B.c4.ph(0.06),p=A.oP(B.c4,B.cC,B.cX,0,B.b1,B.IZ,s,B.ks,s,B.aY),o=A.aZ3(s,s,s,s,s,s,s,s,s,B.bC,s,B.IZ,s,s,B.ks,B.L6,s,s,B.aY,s),n=A.aTe(s,s,s,s,s,s,s,s,s,B.c4,s,s,s,s,s,s,s,s,B.aY,s)
 n=r.ax9(B.KD,B.Nn,B.Pe,B.Pj,new A.wC(p),q,B.RT,new A.tl(s,B.dQ,0,s,B.I,B.c4.ph(0.12),s,new A.be(B.cR,t.RP),s,s,s,s),new A.xw(o),B.JE,B.aay,B.Nd,new A.yE(n),B.JE)
-return new A.pd(s,s,s,$.b6q(),"EduNile \u0644\u0644\u0645\u062f\u0631\u0651\u0633\u064a\u0646",n,B.yT,B.a0p,B.a0L,!1,s)}}
+return new A.pd(s,s,s,$.b6q(),"\u0645\u0646\u0647\u0627\u062c \u2014 \u0627\u0644\u0645\u062f\u0631\u0651\u0633",n,B.yT,B.a0p,B.a0L,!1,s)}}
 A.CF.prototype={
 ak(){return new A.a39()}}
 A.a39.prototype={
@@ -50395,7 +50395,7 @@ case 1:return A.z(q,r)}})
 return A.A($async$Dw,r)},
 xD(){var s=0,r=A.B(t.Nl),q,p=this,o,n,m,l,k,j,i
 var $async$xD=A.w(function(a,b){if(a===1)return A.y(b,r)
-for(;;)switch(s){case 0:j=p.ge0().dB("teachers").eY("status, status_reason, commission_rate_percent").f5("id",p.gtj())
+for(;;)switch(s){case 0:j=p.ge0().dB("teachers").eY("status, status_reason").f5("id",p.gtj())
 s=3
 return A.p(A.F_(j.M8(j.ET("limit","1")),j.$ti.c),$async$xD)
 case 3:i=b
