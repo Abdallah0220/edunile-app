@@ -32,11 +32,11 @@ x=J.ap(d)
 w=A.bM(x.h(d,"display_name"))
 v=y.e
 w=A.b([A.aJ(w==null?"\u0645\u062f\u0631\u0651\u0633":w,u,u,u,C.ei,u,u)],v)
-if(J.d(x.h(d,"is_verified"),!0))C.c.N(w,A.b([C.b6,D.a98],v))
-w.push(C.bj)
+if(J.d(x.h(d,"is_verified"),!0))C.c.N(w,A.b([C.b7,D.a98],v))
+w.push(C.b6)
 x=A.bM(x.h(d,"bio"))
 w.push(A.aJ(x==null?"\u0645\u0641\u064a\u0634 \u0646\u0628\u0630\u0629 \u0644\u0633\u0647.":x,u,u,u,C.bT,u,u))
-return new A.bN(C.bf,A.cc(w,C.ae,C.v,C.F),u)},
+return new A.bS(C.bg,A.cc(w,C.ae,C.v,C.F),u)},
 $S:759};(function inheritance(){var x=a.inherit,w=a.inheritMany
 x(B.aSd,A.rq)
 x(B.uS,A.p_)
@@ -46,4 +46,4 @@ var y={j:A.a9("d_<aj<h,o?>?>"),g:A.a9("lE"),e:A.a9("D<f>"),h:A.a9("aj<h,o?>?")};
 D.a98=new A.uM("\u0645\u0648\u062b\u0651\u0642",C.a99,null)
 D.aei=new A.bF("\u0627\u0644\u0645\u062f\u0631\u0651\u0633",null,null,null,null,null,null,null,null)})();(function lazyInitializers(){var x=a.lazyFinal
 x($,"bu7","b8e",()=>E.ia.$2$1(new B.aSd(),y.h,A.a9("h")))})()};
-(a=>{a["LjOoHGmVlk7XgCa4a0BGfpzeGWM="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["XPDoN8Wiq9CiBUd1F9LVlZQzqAc="]=a.current})($__dart_deferred_initializers__);
