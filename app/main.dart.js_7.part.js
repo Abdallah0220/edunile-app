@@ -1,6 +1,6 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var J,A,C,B={
-bbs(d){return new B.p4(null)},
+bbt(d){return new B.p4(null)},
 p4:function p4(d){this.a=d},
 Jf:function Jf(d){var _=this
 _.w=d
@@ -17,7 +17,7 @@ this.b=e},
 aEV:function aEV(d){this.a=d},
 aEW:function aEW(d){this.a=d},
 aEX:function aEX(d){this.a=d},
-boO(d,e){if(d instanceof A.FD)return"\u0645\u062d\u062a\u0627\u062c \u062a\u0633\u062c\u0644 \u062f\u062e\u0648\u0644 \u0627\u0644\u0623\u0648\u0644. \u0633\u062c\u0651\u0644 \u062f\u062e\u0648\u0644\u0643 \u0648\u0627\u0631\u062c\u0639 \u062a\u0627\u0646\u064a."
+boP(d,e){if(d instanceof A.FD)return"\u0645\u062d\u062a\u0627\u062c \u062a\u0633\u062c\u0644 \u062f\u062e\u0648\u0644 \u0627\u0644\u0623\u0648\u0644. \u0633\u062c\u0651\u0644 \u062f\u062e\u0648\u0644\u0643 \u0648\u0627\u0631\u062c\u0639 \u062a\u0627\u0646\u064a."
 if(y.k.b(d))return d.j(0)
 if(d instanceof A.wB)return d.a
 return e}},D
@@ -41,7 +41,7 @@ x=1
 break}r.R(new B.aES(r))
 u=4
 n=r.gev()
-q=n.fh(0,$.iR(),y.g)
+q=n.fh(0,$.iS(),y.g)
 x=7
 return A.p(q.G1(k),$async$vI)
 case 7:p=e
@@ -74,7 +74,7 @@ w=C.c.gS(u.z.w.PF().j(0).split(" "))
 x=x===C.e?"\u0627\u0644\u0643\u0648\u0631\u0633 \u0645\u0641\u062a\u0648\u062d \u0644\u062d\u062f "+w+".":"The course is open until "+w+"."
 q.push(new A.Eo(r,x,C.R_,A.i_(A.X((A.N(d).gK(0)==="en"?C.h:C.e)===C.e?"\u0631\u0648\u062d \u0644\u0643\u0648\u0631\u0633\u0627\u062a\u064a":"Go to my courses",t,t,t,t,t,t),t,t,new B.aEW(d),t,t),t))}else{x=A.ha(!0,u.w,D.R4,t,1,t,!1,new B.aEX(u),D.a9G,t,t)
 w=u.x
-v=w?t:u.gadM()
+v=w?t:u.gadN()
 if(w)w=D.a91
 else w=A.X((A.N(d).gK(0)==="en"?C.h:C.e)===C.e?"\u062a\u0641\u0639\u064a\u0644":"Activate",t,t,t,t,t,t)
 v=A.b([x,C.aw,A.il(w,v,t)],r)
@@ -100,7 +100,7 @@ B.aEU.prototype={
 $0(){var x=this.a,w=x.c
 w.toString
 w=(A.N(w).gK(0)==="en"?C.h:C.e)===C.e?"\u062a\u0639\u0630\u0651\u0631 \u0625\u062a\u0645\u0627\u0645 \u0627\u0644\u0639\u0645\u0644\u064a\u0629. \u062c\u0631\u0651\u0628 \u062a\u0627\u0646\u064a.":"That did not work. Try again."
-return x.y=B.boO(this.b,w)},
+return x.y=B.boP(this.b,w)},
 $S:0}
 B.aEV.prototype={
 $0(){return this.a.x=!1},
@@ -111,14 +111,14 @@ $S:0}
 B.aEX.prototype={
 $1(d){return this.a.vI()},
 $S:31};(function installTearOffs(){var x=a._instance_0u
-x(B.Jf.prototype,"gadM","vI",0)})();(function inheritance(){var x=a.inherit,w=a.inheritMany
+x(B.Jf.prototype,"gadN","vI",0)})();(function inheritance(){var x=a.inherit,w=a.inheritMany
 x(B.p4,A.rX)
 x(B.Jf,A.pj)
 w(A.pg,[B.aER,B.aES,B.aET,B.aEU,B.aEV,B.aEW])
-x(B.aEX,A.iV)})()
+x(B.aEX,A.iW)})()
 A.Be(b.typeUniverse,JSON.parse('{"p4":{"W":[],"f":[]},"Jf":{"af":["p4"]}}'))
 var y={g:A.a7("kH"),e:A.a7("C<f>"),k:A.a7("xY"),f:A.a7("~")};(function constants(){D.R4=new A.xQ(null,null,null,null,null,null,null,null,null,null,"XXXX-XXXX-XXXX",null,null,null,null,null,!0,!0,!1,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,!0,null,null,null,null)
 D.a3o=new A.q1(20,null,null)
 D.a91=new A.ee(18,18,D.a3o,null)
 D.a9G=new A.a0i(2,"characters")})()};
-(a=>{a["Sul44s+I0O5mjrE+malgXmhtan0="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["7Bi/dzpNcok7ydtApruvu6ikR4w="]=a.current})($__dart_deferred_initializers__);
