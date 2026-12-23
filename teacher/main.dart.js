@@ -51843,41 +51843,46 @@ break
 case 6:case 1:return A.v(q,r)
 case 2:return A.u(o.at(-1),r)}})
 return A.w($async$t7,r)},
-L(a3){var s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,c,b=this,a=null,a0=b.gcS().dk($.aWU(),t.rx),a1=A.aH(a3).gaw()==="en"?B.n:B.f,a2=new A.iY(a1)
-a1=a1===B.f
-s=A.kZ(a,A.ae(a1?"\u0643\u0648\u0631\u0633 \u062c\u062f\u064a\u062f":"New course",a,a,a,a,a,a))
-r=a1?"\u0627\u0644\u0643\u0648\u0631\u0633 \u0628\u064a\u062a\u062d\u0641\u0638 \u0643\u0645\u0633\u0648\u062f\u0629":"The course is saved as a draft"
-r=A.TV(a1?"\u0644\u0645\u0627 \u062a\u062e\u0644\u0635 \u0627\u0644\u062f\u0631\u0648\u0633 \u0648\u062a\u062d\u062f\u062f \u0641\u064a\u062f\u064a\u0648 \u0644\u0643\u0644 \u062f\u0631\u0633\u060c \u0627\u0628\u0639\u062a \u0627\u0644\u0643\u0648\u0631\u0633 \u0644\u0644\u0645\u0631\u0627\u062c\u0639\u0629 \u0645\u0646 \u0635\u0641\u062d\u0629 \u0627\u0644\u0643\u0648\u0631\u0633. \u0627\u0644\u0646\u0634\u0631 \u0628\u0625\u064a\u062f \u0627\u0644\u0625\u062f\u0627\u0631\u0629.":"When the lessons are done and every lesson has a video, send the course for review from the course page. Publishing is up to the admin.",r,B.t2)
-q=a1?"\u0627\u0633\u0645 \u0627\u0644\u0643\u0648\u0631\u0633":"Course name"
-q=A.eF(!1,b.w,A.fJ(a,a,a,a,a,a,a,a,!0,a,a,a,a,a,a,a,a,a,a,a,a,a,a,a,a,a,a,a,a,a,a,a1?"\u0645\u062b\u0627\u0644: \u0627\u0644\u0641\u064a\u0632\u064a\u0627\u0621 \u0627\u0644\u062d\u062f\u064a\u062b\u0629 \u2014 \u0641\u0635\u0644 \u0623\u0648\u0644":"For example: Modern physics, chapter one",a,a,a,a,a,a,a,a,q,!0,!0,!1,a,a,a,a,a,a,a,a,a,a,a,a,a,a),a,a,1,!1,a,a,a)
-p=A.eF(!1,b.x,A.fJ(a,a,a,a,a,a,a,a,!0,a,a,a,a,a,a,a,a,a,a,a,a,a,a,a,a,a,a,a,a,a,a,a,a,a,a,a,a,a,a,a,a1?"\u0633\u0637\u0631 \u062a\u0639\u0631\u064a\u0641\u064a (\u0627\u062e\u062a\u064a\u0627\u0631\u064a)":"Tagline (optional)",!0,!0,!1,a,a,a,a,a,a,a,a,a,a,a,a,a,a),a,a,1,!1,a,a,a)
-o=A.eF(!1,b.y,A.fJ(a,a,a,a,a,a,a,a,!0,a,a,a,a,a,a,a,a,a,a,a,a,a,a,a,a,a,a,a,a,a,a,a,a,a,a,a,a,a,a,a,a1?"\u0648\u0635\u0641 \u0627\u0644\u0643\u0648\u0631\u0633 (\u0627\u062e\u062a\u064a\u0627\u0631\u064a)":"Course description (optional)",!0,!0,!1,a,a,a,a,a,a,a,a,a,a,a,a,a,a),a,a,3,!1,a,a,a)
-n=b.Q
-m=A.ae(a1?"\u0643\u0648\u0631\u0633 \u0645\u062c\u0627\u0646\u064a":"Free course",a,a,a,a,a,a)
-l=A.ae(a1?"\u0627\u0644\u0637\u0627\u0644\u0628 \u064a\u0646\u0636\u0645 \u0628\u0646\u0641\u0633\u0647 \u0645\u0646 \u063a\u064a\u0631 \u0643\u0648\u062f \u0648\u0645\u0646 \u063a\u064a\u0631 \u0641\u0644\u0648\u0633\u060c \u0648\u0645\u0634 \u0628\u062a\u062a\u062d\u0633\u0628 \u0644\u0643 \u0628\u064a\u0639\u0629 \u0648\u0644\u0627 \u0639\u0645\u0648\u0644\u0629.":"Students join by themselves, with no code and no money, and no sale or commission is counted for you.",a,a,a,a,a,a)
-k=A.fZ(A.eF(!1,b.z,A.fJ(a,a,a,a,a,a,a,a,!0,a,a,a,a,a,a,a,a,a,a,a,a,a,a,a,a,a,a,a,a,a,a,a,a,a,a,a,a,a,a,a,a1?"\u0627\u0644\u0633\u0639\u0631 \u0628\u0627\u0644\u062c\u0646\u064a\u0647":"Price in EGP",!0,!0,!1,a,a,a,a,a,a,a,a,a,a,a,a,a,a),!n,B.lb,1,!1,a,a,B.j))
+L(a5){var s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,c,b,a,a0=this,a1=null,a2=a0.gcS().dk($.aWU(),t.rx),a3=A.aH(a5).gaw()==="en"?B.n:B.f,a4=new A.iY(a3)
+a3=a3===B.f
+s=A.kZ(a1,A.ae(a3?"\u0643\u0648\u0631\u0633 \u062c\u062f\u064a\u062f":"New course",a1,a1,a1,a1,a1,a1))
+r=a3?"\u0627\u0644\u0643\u0648\u0631\u0633 \u0628\u064a\u062a\u062d\u0641\u0638 \u0643\u0645\u0633\u0648\u062f\u0629":"The course is saved as a draft"
+r=A.TV(a3?"\u0644\u0645\u0627 \u062a\u062e\u0644\u0635 \u0627\u0644\u062f\u0631\u0648\u0633 \u0648\u062a\u062d\u062f\u062f \u0641\u064a\u062f\u064a\u0648 \u0644\u0643\u0644 \u062f\u0631\u0633\u060c \u0627\u0628\u0639\u062a \u0627\u0644\u0643\u0648\u0631\u0633 \u0644\u0644\u0645\u0631\u0627\u062c\u0639\u0629 \u0645\u0646 \u0635\u0641\u062d\u0629 \u0627\u0644\u0643\u0648\u0631\u0633. \u0627\u0644\u0646\u0634\u0631 \u0628\u0625\u064a\u062f \u0627\u0644\u0625\u062f\u0627\u0631\u0629.":"When the lessons are done and every lesson has a video, send the course for review from the course page. Publishing is up to the admin.",r,B.t2)
+q=a3?"\u0627\u0633\u0645 \u0627\u0644\u0643\u0648\u0631\u0633":"Course name"
+q=A.eF(!1,a0.w,A.fJ(a1,a1,a1,a1,a1,a1,a1,a1,!0,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a3?"\u0645\u062b\u0627\u0644: \u0627\u0644\u0641\u064a\u0632\u064a\u0627\u0621 \u0627\u0644\u062d\u062f\u064a\u062b\u0629 \u2014 \u0641\u0635\u0644 \u0623\u0648\u0644":"For example: Modern physics, chapter one",a1,a1,a1,a1,a1,a1,a1,a1,q,!0,!0,!1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1),a1,a1,1,!1,a1,a1,a1)
+p=A.eF(!1,a0.x,A.fJ(a1,a1,a1,a1,a1,a1,a1,a1,!0,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a3?"\u0633\u0637\u0631 \u062a\u0639\u0631\u064a\u0641\u064a (\u0627\u062e\u062a\u064a\u0627\u0631\u064a)":"Tagline (optional)",!0,!0,!1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1),a1,a1,1,!1,a1,a1,a1)
+o=A.eF(!1,a0.y,A.fJ(a1,a1,a1,a1,a1,a1,a1,a1,!0,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a3?"\u0648\u0635\u0641 \u0627\u0644\u0643\u0648\u0631\u0633 (\u0627\u062e\u062a\u064a\u0627\u0631\u064a)":"Course description (optional)",!0,!0,!1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1),a1,a1,3,!1,a1,a1,a1)
+n=a0.Q
+m=A.ae(a3?"\u0643\u0648\u0631\u0633 \u0645\u062c\u0627\u0646\u064a":"Free course",a1,a1,a1,a1,a1,a1)
+l=A.ae(a3?"\u0627\u0644\u0637\u0627\u0644\u0628 \u064a\u0646\u0636\u0645 \u0628\u0646\u0641\u0633\u0647 \u0645\u0646 \u063a\u064a\u0631 \u0643\u0648\u062f \u0648\u0645\u0646 \u063a\u064a\u0631 \u0641\u0644\u0648\u0633\u060c \u0648\u0645\u0634 \u0628\u062a\u062a\u062d\u0633\u0628 \u0644\u0643 \u0628\u064a\u0639\u0629 \u0648\u0644\u0627 \u0639\u0645\u0648\u0644\u0629.":"Students join by themselves, with no code and no money, and no sale or commission is counted for you.",a1,a1,a1,a1,a1,a1)
+k=A.fZ(A.eF(!1,a0.z,A.fJ(a1,a1,a1,a1,a1,a1,a1,a1,!0,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a3?"\u0627\u0644\u0633\u0639\u0631 \u0628\u0627\u0644\u062c\u0646\u064a\u0647":"Price in EGP",!0,!0,!1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1),!n,B.lb,1,!1,a1,a1,B.j))
 j=t.p
-k=A.dO(A.b([k,B.l3,A.fZ(A.eF(!1,b.as,A.fJ(a,a,a,a,a,a,a,a,!0,a,a,a,a,a,a,a,a,a,a,a,a,a,a,a,a,a,a,a,a,a,a,a,a,a,a,a,a,a,a,a,a1?"\u0645\u062f\u0629 \u0627\u0644\u0648\u0635\u0648\u0644 (\u064a\u0648\u0645)":"Access length (days)",!0,!0,!1,a,a,a,a,a,a,a,a,a,a,a,a,a,a),a,B.lb,1,!1,a,a,B.j))],j),B.a1,B.u,B.z,0)
-i=A.mh(new A.aDA(b,a2),new A.aDB(a2),new A.aDC(),new A.aDD(b),a0,t.E0)
-h=A.eF(!1,b.at,A.fJ(a,a,a,a,a,a,a,a,!0,a,a,a,a,a,a,a,a,a,a,a,a,a,a,a,a,a,a,a,a,a,a,"https://\u2026",a,a,a,a,a,a,a,a,a1?"\u0644\u064a\u0646\u0643 \u0635\u0648\u0631\u0629 \u0627\u0644\u063a\u0644\u0627\u0641 (\u0627\u062e\u062a\u064a\u0627\u0631\u064a)":"Cover image link (optional)",!0,!0,!1,a,a,a,a,a,a,a,a,a,a,a,a,a,a),a,a,1,!1,a,a,B.j)
-g=A.yq(a1?"\u0627\u0644\u0645\u062d\u062a\u0648\u0649":"Content")
-f=b.ax
-e=""+b.gWY()
-d=""+f.length
-r=A.b([r,B.bX,q,B.al,p,B.al,o,B.al,new A.ZN(n,new A.aDE(b),m,l,B.af,a),k,B.al,i,B.al,h,B.er,g,A.ae(a1?e+" \u062f\u0631\u0633 \u0641\u064a "+d+" \u0642\u0633\u0645. \u0627\u0644\u0641\u064a\u062f\u064a\u0648\u0647\u0627\u062a \u0628\u062a\u062a\u062d\u0637 \u0628\u0639\u062f \u0645\u0627 \u062a\u062d\u0641\u0638\u060c \u0645\u0646 \u0635\u0641\u062d\u0629 \u0627\u0644\u0643\u0648\u0631\u0633 \u0623\u0648 \u0645\u0646 \u0645\u0643\u062a\u0628\u0629 \u0627\u0644\u0641\u064a\u062f\u064a\u0648\u0647\u0627\u062a.":e+" lessons in "+d+" sections. Videos are added after saving, from the course page or the video library.",a,a,a,B.T,a,a),B.al],j)
-for(c=0;q=f.length,c<q;++c){p=f[c]
-q=q===1?a:new A.aDF(b,c)
-B.c.O(r,A.b([new A.a80(c,p,q,new A.aDG(b,c),new A.aDH(b,c),a),B.al],j))}r.push(new A.dV(B.c7,a,a,A.uD(B.hi,A.ae(a1?"\u0642\u0633\u0645 \u062c\u062f\u064a\u062f":"New section",a,a,a,a,a,a),new A.aDI(b)),a))
-q=b.CW
-if(q!=null)B.c.O(r,A.b([B.al,A.ae(q,a,a,a,B.T.bW(B.bR),a,a)],j))
-r.push(B.bX)
-q=A.oY(a,a,a,a,a,B.Jc,a,a,a,a)
-p=b.ch
-o=p?a:b.gagq()
-if(p)a1=a1?"\u062c\u0627\u0631\u064d \u0627\u0644\u062d\u0641\u0638\u2026":"Saving\u2026"
-else a1=a1?"\u062d\u0641\u0638 \u0627\u0644\u0643\u0648\u0631\u0633 \u0643\u0645\u0633\u0648\u062f\u0629":"Save the course as a draft"
-r.push(A.jm(A.ae(a1,a,a,a,a,a,a),o,q))
-return A.id(s,A.n3(A.b([B.cX,new A.aZ(B.bb,A.bR(r,B.aq,a,B.u,B.z),a)],j),B.Q4,a,!1),a)}}
+k=A.dO(A.b([k,B.l3,A.fZ(A.eF(!1,a0.as,A.fJ(a1,a1,a1,a1,a1,a1,a1,a1,!0,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a3?"\u0645\u062f\u0629 \u0627\u0644\u0648\u0635\u0648\u0644 (\u064a\u0648\u0645)":"Access length (days)",!0,!0,!1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1),a1,B.lb,1,!1,a1,a1,B.j))],j),B.a1,B.u,B.z,0)
+i=A.mh(new A.aDA(a0,a4),new A.aDB(a4),new A.aDC(),new A.aDD(a0),a2,t.E0)
+h=A.eF(!1,a0.at,A.fJ(a1,a1,a1,a1,a1,a1,a1,a1,!0,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,"https://\u2026",a1,a1,a1,a1,a1,a1,a1,a1,a3?"\u0644\u064a\u0646\u0643 \u0635\u0648\u0631\u0629 \u0627\u0644\u063a\u0644\u0627\u0641 (\u0627\u062e\u062a\u064a\u0627\u0631\u064a)":"Cover image link (optional)",!0,!0,!1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1,a1),a1,a1,1,!1,a1,a1,B.j)
+g=A.yq(a3?"\u0627\u0644\u0645\u062d\u062a\u0648\u0649":"Content")
+f=a0.gWY()
+e=a0.ax
+d=e.length
+c=""+f
+if(a3)f=c+" \u062f\u0631\u0633 \u0641\u064a "+d+" \u0642\u0633\u0645. \u0627\u0644\u0641\u064a\u062f\u064a\u0648\u0647\u0627\u062a \u0628\u062a\u062a\u062d\u0637 \u0628\u0639\u062f \u0645\u0627 \u062a\u062d\u0641\u0638\u060c \u0645\u0646 \u0635\u0641\u062d\u0629 \u0627\u0644\u0643\u0648\u0631\u0633 \u0623\u0648 \u0645\u0646 \u0645\u0643\u062a\u0628\u0629 \u0627\u0644\u0641\u064a\u062f\u064a\u0648\u0647\u0627\u062a."
+else{f=f===1?"lesson":"lessons"
+b=d===1?"section":"sections"
+b=c+" "+f+" in "+d+" "+b+". Videos are added after saving, from the course page or the video library."
+f=b}f=A.b([r,B.bX,q,B.al,p,B.al,o,B.al,new A.ZN(n,new A.aDE(a0),m,l,B.af,a1),k,B.al,i,B.al,h,B.er,g,A.ae(f,a1,a1,a1,B.T,a1,a1),B.al],j)
+for(a=0;r=e.length,a<r;++a){q=e[a]
+r=r===1?a1:new A.aDF(a0,a)
+B.c.O(f,A.b([new A.a80(a,q,r,new A.aDG(a0,a),new A.aDH(a0,a),a1),B.al],j))}f.push(new A.dV(B.c7,a1,a1,A.uD(B.hi,A.ae(a3?"\u0642\u0633\u0645 \u062c\u062f\u064a\u062f":"New section",a1,a1,a1,a1,a1,a1),new A.aDI(a0)),a1))
+r=a0.CW
+if(r!=null)B.c.O(f,A.b([B.al,A.ae(r,a1,a1,a1,B.T.bW(B.bR),a1,a1)],j))
+f.push(B.bX)
+r=A.oY(a1,a1,a1,a1,a1,B.Jc,a1,a1,a1,a1)
+q=a0.ch
+p=q?a1:a0.gagq()
+if(q)a3=a3?"\u062c\u0627\u0631\u064d \u0627\u0644\u062d\u0641\u0638\u2026":"Saving\u2026"
+else a3=a3?"\u062d\u0641\u0638 \u0627\u0644\u0643\u0648\u0631\u0633 \u0643\u0645\u0633\u0648\u062f\u0629":"Save the course as a draft"
+f.push(A.jm(A.ae(a3,a1,a1,a1,a1,a1,a1),p,r))
+return A.id(s,A.n3(A.b([B.cX,new A.aZ(B.bb,A.bR(f,B.aq,a1,B.u,B.z),a1)],j),B.Q4,a1,!1),a1)}}
 A.aDl.prototype={
 $2(a,b){return a+b.b.length},
 $S:416}
@@ -52515,11 +52520,14 @@ return A.jv(!1,B.a0,!0,s,A.t8(!1,s,!0,A.fr(A.dO(A.b([B.RC,B.eq,A.ae(q,s,s,s,B.aS
 A.a8_.prototype={
 L(a){var s,r,q=this,p=null,o=A.BH(B.cb),n=A.oA(18),m=q.c,l=A.ae(m.b,p,p,p,B.aS,p,p),k=A.aH(a).gaw()==="en"?B.n:B.f
 m=m.c
-s=""+m.length
-r=t.p
-s=A.dO(A.b([A.fZ(A.bR(A.b([l,B.cx,A.ae(k===B.f?s+" \u062f\u0631\u0648\u0633":s+" lessons",p,p,p,B.cV,p,p)],r),B.au,p,B.u,B.z)),A.b_B(B.rY,new A.aMg(),new A.aMh(q),t.N),new A.G0(B.a60,q.d,!0,p)],r),B.a1,B.u,B.z,0)
+s=m.length
+r=""+s
+if(k===B.f)k=r+" \u062f\u0631\u0648\u0633"
+else{k=s===1?"lesson":"lessons"
+k=r+" "+k}s=t.p
+k=A.dO(A.b([A.fZ(A.bR(A.b([l,B.cx,A.ae(k,p,p,p,B.cV,p,p)],s),B.au,p,B.u,B.z)),A.b_B(B.rY,new A.aMg(),new A.aMh(q),t.N),new A.G0(B.a60,q.d,!0,p)],s),B.a1,B.u,B.z,0)
 m=A.b06(!1,new A.aMi(q),m.length,q.x,B.Eh,!0)
-return A.CB(A.bR(A.b([new A.aZ(B.Qa,s,p),B.iU,m,B.iU,new A.dV(B.ih,p,p,new A.aZ(B.rh,A.uD(B.hi,A.ae((A.aH(a).gaw()==="en"?B.n:B.f)===B.f?"\u0625\u0636\u0627\u0641\u0629 \u062f\u0631\u0633":"Add lesson",p,p,p,p,p,p),new A.aMj(q)),p),p)],r),B.aq,p,B.u,B.z),new A.cU(B.aZ,p,o,n,p,p,p,B.ay),B.dX)}}
+return A.CB(A.bR(A.b([new A.aZ(B.Qa,k,p),B.iU,m,B.iU,new A.dV(B.ih,p,p,new A.aZ(B.rh,A.uD(B.hi,A.ae((A.aH(a).gaw()==="en"?B.n:B.f)===B.f?"\u0625\u0636\u0627\u0641\u0629 \u062f\u0631\u0633":"Add lesson",p,p,p,p,p,p),new A.aMj(q)),p),p)],s),B.aq,p,B.u,B.z),new A.cU(B.aZ,p,o,n,p,p,p,B.ay),B.dX)}}
 A.aMh.prototype={
 $1(a){var s
 if(a==="delete"){s=this.a
@@ -53484,22 +53492,23 @@ $1(a){var s=this.a.a===B.f,r=s?"\u0645\u0641\u064a\u0634 \u0643\u0648\u0631\u063
 return A.Sn(s?"\u0644\u0645\u0627 \u062a\u0639\u0645\u0644 \u0643\u0648\u0631\u0633 \u0648\u062a\u0636\u064a\u0641 \u062f\u0631\u0648\u0633\u0647\u060c \u0647\u062a\u0644\u0627\u0642\u064a\u0647\u0627 \u0647\u0646\u0627.":"Once you create a course and add its lessons, they appear here.",r)},
 $S:69}
 A.aPj.prototype={
-$1(a){var s,r,q,p,o,n,m,l=null,k=this.a
-$.a_.rx$.push(new A.aPf(k,a))
-s=k.w
+$1(a){var s,r,q,p,o,n,m=null,l=this.a
+$.a_.rx$.push(new A.aPf(l,a))
+s=l.w
 r=A.l(s).h("b7<2>")
 q=new A.b7(s,r).i3(0,0,new A.aPg())
 p=new A.b7(s,r).i3(0,0,new A.aPh())
 r=""+q
-o=""+p
-n=""+(q-p)
-m=t.p
-n=A.b([A.ae(this.b.a===B.f?r+" \u062f\u0631\u0633 \xb7 "+o+" \u0639\u0644\u064a\u0647\u0645 \u0641\u064a\u062f\u064a\u0648 \xb7 "+n+" \u0645\u0646 \u063a\u064a\u0631 \u0641\u064a\u062f\u064a\u0648":r+" lessons \xb7 "+o+" with a video \xb7 "+n+" without",l,l,l,B.T,l,l)],m)
-r=k.y
-if(r!=null)B.c.O(n,A.b([B.al,A.ae(r,l,l,l,B.T.bW(B.bR),l,l)],m))
-n.push(B.bX)
-for(r=J.aK(a);r.p();){o=r.gM()
-n.push(new A.a2S(o,s.i(0,o.a),new A.aPi(k,o),l))}return A.bR(n,B.aq,l,B.u,B.z)},
+if(this.b.a===B.f)r=r+" \u062f\u0631\u0633 \xb7 "+p+" \u0639\u0644\u064a\u0647\u0645 \u0641\u064a\u062f\u064a\u0648 \xb7 "+(q-p)+" \u0645\u0646 \u063a\u064a\u0631 \u0641\u064a\u062f\u064a\u0648"
+else{o=q===1?"lesson":"lessons"
+o=r+" "+o+" \xb7 "+p+" with a video \xb7 "+(q-p)+" without"
+r=o}o=t.p
+r=A.b([A.ae(r,m,m,m,B.T,m,m)],o)
+n=l.y
+if(n!=null)B.c.O(r,A.b([B.al,A.ae(n,m,m,m,B.T.bW(B.bR),m,m)],o))
+r.push(B.bX)
+for(o=J.aK(a);o.p();){n=o.gM()
+r.push(new A.a2S(n,s.i(0,n.a),new A.aPi(l,n),m))}return A.bR(r,B.aq,m,B.u,B.z)},
 $S:123}
 A.aPf.prototype={
 $1(a){var s=this.a
@@ -53529,8 +53538,9 @@ L(a0){var s,r,q,p,o,n,m,l,k,j,i,h=this,g=null,f=h.d,e=f==null,d=e?0:J.acc(f,0,ne
 if(e)s=(A.aH(a0).gaw()==="en"?B.n:B.f)===B.f?"\u0628\u0646\u062c\u064a\u0628 \u0627\u0644\u062f\u0631\u0648\u0633\u2026":"Loading the lessons\u2026"
 else{s=A.aH(a0).gaw()==="en"?B.n:B.f
 r=A.k(d)
-q=A.k(c)
-s=s===B.f?r+" \u062f\u0631\u0633 \xb7 "+q+" \u0639\u0644\u064a\u0647\u0645 \u0641\u064a\u062f\u064a\u0648":r+" lessons \xb7 "+q+" with a video"}r=t.p
+if(s===B.f)s=r+" \u062f\u0631\u0633 \xb7 "+A.k(c)+" \u0639\u0644\u064a\u0647\u0645 \u0641\u064a\u062f\u064a\u0648"
+else{s=d===1?"lesson":"lessons"
+s=r+" "+s+" \xb7 "+A.k(c)+" with a video"}}r=t.p
 s=A.fZ(A.bR(A.b([a,B.cx,A.ae(s,g,g,g,B.T,g,g)],r),B.au,g,B.u,B.z))
 b=b.d.a
 switch(b){case 2:a=(A.aH(a0).gaw()==="en"?B.n:B.f)===B.f?"\u0645\u0646\u0634\u0648\u0631":"Published"
