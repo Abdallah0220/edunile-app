@@ -1,6 +1,6 @@
 {
-    "name": "edunile_student",
-    "short_name": "edunile_student",
+    "name": "منهاج",
+    "short_name": "منهاج",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#F7F2E8",
