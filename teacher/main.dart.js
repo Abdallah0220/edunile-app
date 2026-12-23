@@ -52645,7 +52645,7 @@ $S:156}
 A.wr.prototype={
 lX(a,b){var s,r,q,p=null,o=b.dl($.op(),t.v1),n=A.al(a).ga9()==="en"?B.m:B.f,m=new A.fs(n)
 n=n===B.f
-s=A.a3(n?"\u0627\u0644\u0643\u0648\u0631\u0633\u0627\u062a":"Courses",p,p,p,p,p,p)
+s=A.a3((n?"\u0627\u0644\u0643\u0648\u0631\u0633\u0627\u062a":"Courses")+" \u2605",p,p,p,p,p,p)
 r=A.z0(B.rZ,A.a3(n?"\u0641\u064a\u062f\u064a\u0648\u0647\u0627\u062a\u064a":"My videos",p,p,p,p,p,p),new A.af3(a))
 q=A.a3(n?"\u0643\u0648\u0631\u0633 \u062c\u062f\u064a\u062f":"New course",p,p,p,p,p,p)
 n=t.p
