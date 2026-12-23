@@ -52954,8 +52954,7 @@ else l=(A.T(a).gM(0)==="en"?B.h:B.e)===B.e?"\u0645\u0646\u062a\u0647\u064a":"End
 p=m?B.oE:B.oF
 return A.i2(A.ea(A.b([new A.rT(j,r,56,q,o),B.eq,n,B.cT,new A.v6(l,p,o)],k),B.a_,B.r,B.A,0),B.iT,s,B.ds)}}
 A.aHu.prototype={
-$0(){var s=this.a.c.d
-return A.tv(this.b,"/player/"+s+"/"+s,t.X)},
+$0(){return A.tv(this.b,"/course/"+this.a.c.d,t.X)},
 $S:0}
 A.u6.prototype={
 an(){return new A.KY()}}
