@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex">
+  <title>منهاج — تأكيد الإيميل</title>
+  <style>
+    :root{--paper:#F7F2E8;--surface:#FFFDF8;--rule:#DCD3C2;--ink:#14171C;--action:#D2451E}
+    *{box-sizing:border-box}
+    body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;
+      padding:24px;background:var(--paper);color:var(--ink);
+      font-family:"Segoe UI",Tahoma,"Noto Naskh Arabic","Noto Sans Arabic",Arial,sans-serif}
+    .card{width:100%;max-width:360px;background:var(--surface);border:1px solid var(--rule);
+      border-radius:18px;padding:28px 24px;text-align:center}
+    .mark{font-size:30px;font-weight:700;letter-spacing:-.5px;line-height:1.2}
+    .mark span{display:block;width:34px;height:3px;background:var(--action);border-radius:2px;margin:10px auto 0}
+    h1{margin:18px 0 8px;font-size:18px}
+    p{margin:8px 0 0;font-size:14px;color:#5A5F68;line-height:1.7}
+    .btn{display:block;margin-top:18px;padding:14px;border-radius:12px;background:var(--action);
+      color:#fff;text-decoration:none;font-size:15px;font-weight:600}
+    .ghost{display:block;margin-top:10px;padding:12px;border-radius:12px;border:1px solid var(--rule);
+      color:var(--ink);text-decoration:none;font-size:14px}
+    .small{margin-top:16px;font-size:12px;color:#8A8F98;line-height:1.6}
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="mark">منهاج<span></span></div>
+    <h1 id="title">بنجهّز تأكيد إيميلك…</h1>
+    <p id="line">ثانية واحدة وبنرجّعك للتطبيق عشان تكمّل.</p>
+    <a class="btn" id="openApp" href="#">افتح التطبيق</a>
+    <a class="ghost" id="openWeb" href="#">كمّل من المتصفح</a>
+    <div class="small" id="note">
+      لو التطبيق مش متثبّت عندك، «كمّل من المتصفح» بيفتح منهاج على الويب وبيخلّص التأكيد من هناك.
+    </div>
+  </div>
+  <script>
+    (function () {
+      var app = new URLSearchParams(location.search).get('app') === 'teacher' ? 'teacher' : 'student';
+      var hash = location.hash || '';
+      var search = location.search.replace(/[?&]app=teacher/, '');
+      var suffix = search + hash;
+
+      var scheme = app === 'teacher' ? 'minhaj-teacher' : 'minhaj';
+      var appUrl = scheme + '://auth/confirm' + suffix;
+      var webUrl = (app === 'teacher'
+        ? 'https://abdallah0220.github.io/edunile-app/teacher/'
+        : 'https://abdallah0220.github.io/edunile-app/app/') + suffix;
+
+      document.getElementById('openApp').setAttribute('href', appUrl);
+      document.getElementById('openWeb').setAttribute('href', webUrl);
+
+      if (!hash && !search) {
+        document.getElementById('title').textContent = 'اللينك مش كامل';
+        document.getElementById('line').textContent =
+          'افتح اللينك من الرسالة اللي وصلك بالكامل، أو اطلب لينك جديد من التطبيق.';
+        document.getElementById('openApp').style.display = 'none';
+        return;
+      }
+
+      setTimeout(function () { location.href = appUrl; }, 350);
+      setTimeout(function () {
+        document.getElementById('title').textContent = 'لو التطبيق مفتحش';
+        document.getElementById('line').textContent =
+          'دوس «افتح التطبيق»، أو كمّل من المتصفح — التأكيد بيتم في الحالتين.';
+      }, 2200);
+    })();
+  </script>
+</body>
+</html>

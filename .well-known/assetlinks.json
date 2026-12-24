@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.nilebracket.edunile_student",
+      "sha256_cert_fingerprints": [
+        "B6:86:06:A7:B0:25:DC:DD:29:C1:CC:4D:1B:0E:35:79:56:0F:40:80:44:0A:D7:00:7C:0F:B7:51:87:FB:1D:7D"
+      ]
+    }
+  }
+]
