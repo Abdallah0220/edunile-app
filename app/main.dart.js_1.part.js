@@ -11,20 +11,20 @@ _.Q=!1
 _.at=_.as=null
 _.d=$
 _.c=_.a=null},
-aFp:function aFp(d){this.a=d},
-aFq:function aFq(d,e){this.a=d
+aFq:function aFq(d){this.a=d},
+aFr:function aFr(d,e){this.a=d
 this.b=e},
-aFr:function aFr(d){this.a=d},
-aFu:function aFu(d){this.a=d},
+aFs:function aFs(d){this.a=d},
 aFv:function aFv(d){this.a=d},
 aFw:function aFw(d){this.a=d},
 aFx:function aFx(d){this.a=d},
-aFy:function aFy(d,e){this.a=d
+aFy:function aFy(d){this.a=d},
+aFz:function aFz(d,e){this.a=d
 this.b=e},
-aFz:function aFz(d){this.a=d},
 aFA:function aFA(d){this.a=d},
-aFt:function aFt(d){this.a=d},
-aFs:function aFs(d){this.a=d}}
+aFB:function aFB(d){this.a=d},
+aFu:function aFu(d){this.a=d},
+aFt:function aFt(d){this.a=d}}
 J=c[1]
 B=c[0]
 A=c[2]
@@ -51,19 +51,19 @@ m=n
 if(m==null)p=null
 else{m=m.gde().e.a
 p=m==null?null:m.r}r=p
-if(n==null||r==null){s.R(new C.aFp(s))
+if(n==null||r==null){s.R(new C.aFq(s))
 x=1
 break}u=4
 x=7
-return B.p(n.eF("teacher_applications").a7w(0).fD("applicant_id",r.a).r_(0,"created_at",!1).F8(1),$async$wC)
+return B.p(n.eF("teacher_applications").a7w(0).fE("applicant_id",r.a).r_(0,"created_at",!1).F8(1),$async$wC)
 case 7:q=e
-s.R(new C.aFq(s,q))
+s.R(new C.aFr(s,q))
 u=2
 x=6
 break
 case 4:u=3
 l=t.pop()
-s.R(new C.aFr(s))
+s.R(new C.aFs(s))
 x=6
 break
 case 3:x=2
@@ -78,15 +78,15 @@ h=i
 if(h==null)o=null
 else{h=h.gde().e.a
 o=h==null?null:h.r}q=o
-if(i==null||q==null){r.R(new C.aFu(r))
+if(i==null||q==null){r.R(new C.aFv(r))
 x=1
 break}h=r.w
-if(A.d.cB(h.a.a).length<3){r.R(new C.aFv(r))
+if(A.d.cB(h.a.a).length<3){r.R(new C.aFw(r))
 x=1
 break}n=r.x
-if(A.d.cB(n.a.a).length<3){r.R(new C.aFw(r))
+if(A.d.cB(n.a.a).length<3){r.R(new C.aFx(r))
 x=1
-break}r.R(new C.aFx(r))
+break}r.R(new C.aFy(r))
 u=4
 m=i.eF("teacher_applications")
 l=q.a
@@ -104,13 +104,13 @@ case 4:u=3
 g=t.pop()
 h=B.V(g)
 if(h instanceof B.mm){p=h
-r.R(new C.aFy(r,p))}else r.R(new C.aFz(r))
+r.R(new C.aFz(r,p))}else r.R(new C.aFA(r))
 s.push(6)
 x=5
 break
 case 3:s=[2]
 case 5:u=2
-if(r.c!=null)r.R(new C.aFA(r))
+if(r.c!=null)r.R(new C.aFB(r))
 x=s.pop()
 break
 case 6:case 1:return B.w(v,w)
@@ -184,17 +184,17 @@ i=i===A.e
 x=B.b([m,A.au,l,A.a4,B.U(i?"\u0627\u0644\u0627\u0633\u0645: "+k+" \u2014 \u0627\u0644\u0645\u062c\u0627\u0644: "+x:"Name: "+k+" \u2014 Subject: "+x,j,j,j,A.M,j,j)],n)
 if(u.length!==0)x.push(B.U(i?"\u062a\u0627\u0631\u064a\u062e \u0627\u0644\u062a\u0642\u062f\u064a\u0645: "+u:"Submitted on: "+u,j,j,j,A.M,j,j))
 x=B.b([B.dM(j,B.bC(x,A.a0,A.p,A.v),A.z,j,j,new B.cT(A.ai,j,w,o,j,j,j,A.aA),j,j,A.at,j)],n)
-if(p)A.c.N(x,B.b([A.al,B.FN(B.U(i?"\u0642\u062f\u0651\u0645 \u0637\u0644\u0628 \u062c\u062f\u064a\u062f":"Send a new request",j,j,j,j,j,j),new C.aFt(this),j)],n))
+if(p)A.c.N(x,B.b([A.al,B.FN(B.U(i?"\u0642\u062f\u0651\u0645 \u0637\u0644\u0628 \u062c\u062f\u064a\u062f":"Send a new request",j,j,j,j,j,j),new C.aFu(this),j)],n))
 return B.bC(x,A.ap,A.p,A.v)}}
 var z=a.updateTypes(["W<~>()"])
-C.aFp.prototype={
+C.aFq.prototype={
 $0(){var x,w=this.a
 w.z=!1
 x=w.c
 x.toString
 w.as=(B.N(x).gJ(0)==="en"?A.h:A.e)===A.e?"\u0627\u0644\u0646\u0633\u062e\u0629 \u062f\u064a \u0645\u0634 \u0645\u062a\u0648\u0635\u0644\u0629 \u0628\u0627\u0644\u0633\u064a\u0631\u0641\u0631.":"This build is not connected to the server."},
 $S:0}
-C.aFq.prototype={
+C.aFr.prototype={
 $0(){var x,w=this.a,v=this.b,u=J.ap(v)
 w.at=u.ga8(v)?null:u.gS(v)
 if(u.gc0(v)){x=w.w
@@ -202,59 +202,59 @@ v=J.aF(u.gS(v),"display_name")
 v=B.l(v==null?"":v)
 x.rW(0,x.a.xF(A.bv,A.ex,v))}w.z=!1},
 $S:0}
-C.aFr.prototype={
+C.aFs.prototype={
 $0(){var x,w=this.a
 w.z=!1
 x=w.c
 x.toString
 w.as=(B.N(x).gJ(0)==="en"?A.h:A.e)===A.e?"\u062a\u0639\u0630\u0651\u0631 \u062a\u062d\u0645\u064a\u0644 \u062d\u0627\u0644\u0629 \u0627\u0644\u0637\u0644\u0628. \u062c\u0631\u0651\u0628 \u062a\u0627\u0646\u064a.":"Could not load your request. Try again."},
 $S:0}
-C.aFu.prototype={
+C.aFv.prototype={
 $0(){var x=this.a,w=x.c
 w.toString
 return x.as=(B.N(w).gJ(0)==="en"?A.h:A.e)===A.e?"\u0644\u0627\u0632\u0645 \u062a\u0643\u0648\u0646 \u0645\u0633\u062c\u0644 \u062f\u062e\u0648\u0644.":"You need to be signed in."},
 $S:0}
-C.aFv.prototype={
+C.aFw.prototype={
 $0(){var x=this.a,w=x.c
 w.toString
 return x.as=(B.N(w).gJ(0)==="en"?A.h:A.e)===A.e?"\u0627\u0643\u062a\u0628 \u0627\u0644\u0627\u0633\u0645 \u0627\u0644\u0644\u064a \u0627\u0644\u0637\u0644\u0628\u0629 \u064a\u0634\u0648\u0641\u0648\u0647 (\u0663 \u062d\u0631\u0648\u0641 \u0639\u0644\u0649 \u0627\u0644\u0623\u0642\u0644).":"Write the name students will see (3 characters at least)."},
 $S:0}
-C.aFw.prototype={
+C.aFx.prototype={
 $0(){var x=this.a,w=x.c
 w.toString
 return x.as=(B.N(w).gJ(0)==="en"?A.h:A.e)===A.e?"\u0627\u0643\u062a\u0628 \u0645\u062c\u0627\u0644 \u0627\u0644\u062a\u062f\u0631\u064a\u0633\u060c \u0632\u064a: \u0631\u064a\u0627\u0636\u064a\u0627\u062a \u2014 \u062b\u0627\u0646\u0648\u064a.":"Write your subject, like: Maths \u2014 secondary."},
 $S:0}
-C.aFx.prototype={
+C.aFy.prototype={
 $0(){var x=this.a
 x.Q=!0
 x.as=null},
 $S:0}
-C.aFy.prototype={
+C.aFz.prototype={
 $0(){var x,w=this.a,v=w.c
 v.toString
 v=B.N(v).gJ(0)==="en"?A.h:A.e
 x=this.b.a
 return w.as=v===A.e?"\u062a\u0639\u0630\u0651\u0631 \u0625\u0631\u0633\u0627\u0644 \u0627\u0644\u0637\u0644\u0628: "+x:"Could not send the request: "+x},
 $S:0}
-C.aFz.prototype={
+C.aFA.prototype={
 $0(){var x=this.a,w=x.c
 w.toString
 return x.as=(B.N(w).gJ(0)==="en"?A.h:A.e)===A.e?"\u062a\u0639\u0630\u0651\u0631 \u0625\u0631\u0633\u0627\u0644 \u0627\u0644\u0637\u0644\u0628. \u062c\u0631\u0651\u0628 \u062a\u0627\u0646\u064a.":"Could not send the request. Try again."},
 $S:0}
-C.aFA.prototype={
+C.aFB.prototype={
 $0(){return this.a.Q=!1},
 $S:0}
-C.aFt.prototype={
+C.aFu.prototype={
 $0(){var x=this.a
-return x.R(new C.aFs(x))},
+return x.R(new C.aFt(x))},
 $S:0}
-C.aFs.prototype={
+C.aFt.prototype={
 $0(){return this.a.at=null},
 $S:0};(function installTearOffs(){var x=a._instance_0u
 x(C.Jm.prototype,"gaer","vW",0)})();(function inheritance(){var x=a.inherit,w=a.inheritMany
 x(C.pe,B.pn)
 x(C.Jm,B.nn)
-w(B.pl,[C.aFp,C.aFq,C.aFr,C.aFu,C.aFv,C.aFw,C.aFx,C.aFy,C.aFz,C.aFA,C.aFt,C.aFs])})()
+w(B.pl,[C.aFq,C.aFr,C.aFs,C.aFv,C.aFw,C.aFx,C.aFy,C.aFz,C.aFA,C.aFB,C.aFu,C.aFt])})()
 B.Bj(b.typeUniverse,JSON.parse('{"pe":{"X":[],"f":[]},"Jm":{"af":["pe"]}}'))
 var y={e:B.a7("C<f>"),g:B.a7("h"),b:B.a7("@"),n:B.a7("zC?"),f:B.a7("~")}};
-(a=>{a["bENtuF21ARhFjKaohH1VazofzEc="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["w67XCBULlcaBVJKFqERUTEk+BLc="]=a.current})($__dart_deferred_initializers__);
